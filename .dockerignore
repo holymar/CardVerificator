@@ -1,0 +1,15 @@
+**/.env
+**/.git
+**/.vs
+**/.idea
+**/.vscode
+**/bin
+**/obj
+**/tests
+*.md
+*.sln
+Dockerfile
+.dockerignore
+.gitignore
+.gitattributes
+.editorconfig

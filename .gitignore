@@ -52,3 +52,33 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# JetBrains Rider / ReSharper
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Fleet
+.fleet/
+
+# Code coverage
+*.coverage
+*.coveragexml
+
+# Secrets & environment
+.env
+.env.*
+*.pfx
+*.p12
